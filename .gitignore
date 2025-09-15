@@ -1,0 +1,21 @@
+# Python / Notebooks
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Environnements
+.venv/
+venv/
+.env
+.env.*
+
+# Données lourdes (ne versionne pas les datasets bruts)
+data/
+*.csv
+*.parquet
+*.xlsx
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
